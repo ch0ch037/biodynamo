@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QFrame" name="frame">
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QLabel" name="label">
+         <property name="font">
+          <font>
+           <pointsize>16</pointsize>
+          </font>
+         </property>
+         <property name="text">
+          <string>What is Biodynamo?</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_3">
+         <property name="text">
+          <string>BioDynaMo is a general purpose biodynamics modeller created to model biological phenomenon. From cancer growth to neuroscience, BioDynaMo offers a wide array of functionality to create simulations that aim to be accurate with high performance.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_5">
+         <property name="font">
+          <font>
+           <weight>75</weight>
+           <bold>true</bold>
+           <underline>true</underline>
+          </font>
+         </property>
+         <property name="text">
+          <string>BioDynaMo Team and contributers</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_4">
+         <property name="text">
+          <string/>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QListWidget" name="listWidget">
+         <item>
+          <property name="text">
+           <string>Roman Bauer - Spokesperson</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Vaseleios Vavourakis - Technical Coordinator</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Alberto Di Meglio - Collaboration Board member</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Paolo Zuliani - Collaboration Board member</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Marco Mnace - Collaboration Board member</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Marco Durante - Collaboration Board member</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Olivia Keiser - Collaboration Board member</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Nicolò Cogno - Core Developer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Tobias Duswald - Core Developer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Lukas Breitwieser - Core Developer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Umar Abubacar - Core Developer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Ahmad Hesam - Core Developer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Ryan Bournes - Core Developer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Fons Rademakers - Core Developer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Jack Jennings - Cryo Developer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Cayla Harris - Contributer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Liudmila Rozanova - Scientist(epidemiology)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Alexander Temerev - Sceientist(epidemiology)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Jean de Montigny - Contributer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Lukasz Stempniewicz - Contributer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Berina Bandic - Contributer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Konstantinos Kanellis - Contributer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Giovanni De Toni - Contributer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Robert Harakaly - Contributer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Dorukhan Arslan - Contributer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Nam Nguyen - Contributer</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QFrame" name="frame_2">
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <item>
+        <widget class="QLabel" name="label_2">
+         <property name="font">
+          <font>
+           <pointsize>16</pointsize>
+          </font>
+         </property>
+         <property name="text">
+          <string>What is this project?</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_6">
+         <property name="text">
+          <string>The aim of this project was to build a graphical user interface using PyQt and integrate it with BioDynaMo to abstract the programming required and make the application more approachable. Similar to NetLogo at, least in purpose.  It is currently able to run a select few demos from BioDynamo(Cell division, tumor concept, mars and diffusion).
+
+Furthermore, it is possible to generate a simulation template using button presses,  however, beyond that integration with BioDynaMo hasn't been completed. It is currently not possible to directly edit the code parameters in the source files via the GUI.
+
+ The actual conceptual plotter and visualiser is also limited. Behavior sequencing hasn't been implemented along with some other individual behaviours.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_7">
+         <property name="text">
+          <string>Features for the future:
+1)Saving Project
+2)Live editing
+3)C++ Integration with BioDynaMo behaviours</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_back_to_home">
+         <property name="text">
+          <string>Return home</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

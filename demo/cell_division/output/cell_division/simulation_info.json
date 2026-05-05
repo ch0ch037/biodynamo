@@ -1,0 +1,18 @@
+{
+  "simulation": {
+    "name":"cell_division",
+    "result_dir":"output/cell_division"
+  },
+  "agents": [
+    {
+      "name":"Cell",
+      "glyph":"Glyph",
+      "shape":"Sphere",
+      "scaling_attribute":"diameter_"
+    }
+  ],
+  "extracellular_substances": [
+
+  ],
+  "insitu_script_arguments": ""
+}

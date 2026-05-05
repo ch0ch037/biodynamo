@@ -1,0 +1,24 @@
+{
+  "simulation": {
+    "name":"mars",
+    "result_dir":"output/mars"
+  },
+  "agents": [
+    {
+      "name":"Planet",
+      "glyph":"Glyph",
+      "shape":"Sphere",
+      "scaling_attribute":"diameter_"
+    },
+    {
+      "name":"Satellite",
+      "glyph":"Glyph",
+      "shape":"Sphere",
+      "scaling_attribute":"diameter_"
+    }
+  ],
+  "extracellular_substances": [
+
+  ],
+  "insitu_script_arguments": ""
+}
